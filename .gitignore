@@ -1,0 +1,30 @@
+# Python
+#inside the .gitignore we will no need to push the __pycache__ , *.pyc, venv/ folder and those mentioned inside .gitignore file
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+venv311/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.h5
+*.pth
+*.pt
+
+# Datasets
+data/
+dataset/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+node_modules
