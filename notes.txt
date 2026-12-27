@@ -30,7 +30,7 @@ step 4
 
 step 5
     install docker
-    sudp apt install docker.io -y
+    sudo apt install docker.io -y
     check the version of docker docker --version
 
 step 6
