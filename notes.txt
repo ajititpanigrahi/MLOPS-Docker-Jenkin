@@ -67,4 +67,4 @@ step 10
 step 11
   connect to Jenkins with EC2 IP - 43.205.215.170
   Ex- http://35.154.58.255:8080
-   un - adming pw - 1e9b26a744654cabb876c30b406a6daa
+   un - admin pw - 1e9b26a744654cabb876c30b406a6daa
